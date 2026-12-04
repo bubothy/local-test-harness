@@ -47,6 +47,10 @@ Harness:RegisterModule({
 
 Inside a module: `ctx:get(id)`, `ctx:set(id, value)`, `ctx:connect(signal, handler)`, `ctx:log(...)`. Every callback runs under `pcall`, and every connection is dropped on unload.
 
+## If nothing shows up
+
+Run it while a playtest is loaded, not from the executor's home screen. The loader reports each stage — download, compile, startup, render — and draws the reason in a small panel when one fails, so a silent launch is a bug you can read. The same line goes to the executor console.
+
 ## Requirements
 
 - `Instance` and `loadstring`, plus a writable GUI parent — `gethui()` is preferred, then CoreGui, then PlayerGui. The loader also needs `HttpGet`.
